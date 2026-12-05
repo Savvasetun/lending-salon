@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Центр ЗдоровьЯ | Салон биоэнергетического массажа в Поворино</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    body {
+      font-family: var(--font-sans);
+      background-color: #0f1412;
+      color: #e5ede9;
+    }
+    h1, h2, h3, h4, .font-serif {
+      font-family: var(--font-serif);
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f1412;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #23332a;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #355241;
+    }
+    .glass-card {
+      background: rgba(22, 33, 27, 0.65);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(79, 110, 93, 0.25);
+    }
+    .glass-card:hover {
+      border-color: rgba(79, 110, 93, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-[#0f1412] text-[#e5ede9] antialiased selection:bg-[#355241] selection:text-white">
+
+  <!-- TOP BAR & NAVIGATION -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#0f1412]/85 backdrop-blur-md border-b border-[#23332a]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#4f6e5d] to-[#2e4237] flex items-center justify-center text-white shadow-lg shadow-[#4f6e5d]/20 group-hover:scale-105 transition-transform">
+          <i class="fa-solid fa-spa text-lg"></i>
+        </div>
+        <div>
+          <span class="font-serif text-2xl font-bold tracking-wide text-white block leading-tight">Центр ЗдоровьЯ</span>
+          <span class="text-[10px] tracking-widest text-[#8fa89b] uppercase font-medium">Биомассаж в Поворино</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-[#c4d4cc]">
+        <a href="#about" class="hover:text-white transition-colors">О методе</a>
+        <a href="#results" class="hover:text-white transition-colors">Результаты</a>
+        <a href="#services" class="hover:text-white transition-colors">Услуги и цены</a>
+        <a href="#reviews" class="hover:text-white transition-colors">Отзывы</a>
+        <a href="#contacts" class="hover:text-white transition-colors">Контакты</a>
+      </nav>
+
+      <!-- Phone & CTA -->
+      <div class="hidden lg:flex items-center gap-6">
+        <div class="text-right">
+          <a href="tel:+79803407915" class="flex items-center gap-2 text-sm font-bold text-white hover:text-[#7fa893] transition-colors">
+            <i class="fa-solid fa-phone text-xs text-[#527d65]"></i>
+            +7 (980) 340-79-15
+          </a>
+          <span class="text-[11px] text-[#8fa89b] block">Запись только по телефону</span>
+        </div>
+        <a href="tel:+79803407915" class="bg-[#355241] hover:bg-[#436551] text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-md shadow-[#355241]/30 transition-all hover:-translate-y-0.5 inline-flex items-center gap-2 cursor-pointer">
+          <i class="fa-solid fa-phone-volume"></i> Записаться
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-white text-2xl p-2 focus:outline-none">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#16211b] border-b border-[#23332a] px-6 py-6 space-y-4">
+      <a href="#about" class="block text-lg text-[#c4d4cc] hover:text-white">О методе</a>
+      <a href="#results" class="block text-lg text-[#c4d4cc] hover:text-white">Результаты</a>
+      <a href="#services" class="block text-lg text-[#c4d4cc] hover:text-white">Услуги и цены</a>
+      <a href="#reviews" class="block text-lg text-[#c4d4cc] hover:text-white">Отзывы</a>
+      <a href="#contacts" class="block text-lg text-[#c4d4cc] hover:text-white">Контакты</a>
+      <div class="pt-4 border-t border-[#23332a] flex flex-col gap-3">
+        <a href="tel:+79803407915" class="text-white font-bold flex items-center gap-2 text-lg">
+          <i class="fa-solid fa-phone text-[#527d65]"></i> +7 (980) 340-79-15
+        </a>
+        <span class="text-xs text-[#8fa89b]">Запись осуществляется только по телефону</span>
+        <a href="tel:+79803407915" class="w-full bg-[#355241] text-white py-3 rounded-full font-semibold text-center flex items-center justify-center gap-2">
+          <i class="fa-solid fa-phone"></i> Позвонить для записи
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden">
+    <!-- Background glow elements -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#355241]/15 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-10 right-10 w-96 h-96 bg-[#234537]/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1b2b22] border border-[#2e4738] text-[#8fa89b] text-xs font-semibold tracking-wider uppercase">
+            <i class="fa-solid fa-leaf text-[#639478]"></i> Инновации восточной медицины в Поворино
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.1]">
+            Центр ЗдоровьЯ <br>
+            <span class="italic font-normal text-[#8fa89b]">биоэнергетический</span> массаж
+          </h1>
+
+          <p class="text-lg sm:text-xl text-[#a3b8ad] max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+            Современная методика оздоровления, восстанавливающая проходимость меридианов, снимающая мышечные спазмы и возвращающая жизненную энергию всему организму.
+          </p>
+
+          <!-- Important Phone Banner -->
+          <div class="p-4 rounded-2xl bg-[#17261d] border border-[#355241]/60 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-center sm:text-left">
+              <span class="text-xs text-[#8fa89b] uppercase tracking-wider font-semibold block">Обратите внимание</span>
+              <span class="text-sm font-semibold text-white">Запись осуществляется только по номеру телефона</span>
+            </div>
+            <a href="tel:+79803407915" class="shrink-0 bg-[#355241] hover:bg-[#436551] text-white px-6 py-3 rounded-full font-bold text-base transition-all hover:-translate-y-0.5 flex items-center gap-2 shadow-lg shadow-[#355241]/30">
+              <i class="fa-solid fa-phone"></i> +7 (980) 340-79-15
+            </a>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#services" class="w-full sm:w-auto bg-[#355241] hover:bg-[#436551] text-white px-8 py-4 rounded-full font-semibold shadow-xl shadow-[#355241]/30 transition-all hover:-translate-y-0.5 text-center">
+              Смотреть услуги и цены
+            </a>
+            <a href="#about" class="w-full sm:w-auto px-8 py-4 rounded-full font-semibold border border-[#2e4738] hover:bg-[#16211b] text-white transition-all text-center">
+              Узнать о методе БЭМ
+            </a>
+          </div>
+
+          <!-- Trust Badges with updated stats -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 border-t border-[#23332a]">
+            <div class="bg-[#131c17]/80 p-4 rounded-2xl border border-[#23332a]">
+              <div class="font-serif text-3xl font-bold text-white">19 лет</div>
+              <div class="text-xs text-[#8fa89b] mt-1">В России</div>
+            </div>
+            <div class="bg-[#131c17]/80 p-4 rounded-2xl border border-[#23332a]">
+              <div class="font-serif text-2xl sm:text-3xl font-bold text-[#4ade80]">1 сеанс БЭМ</div>
+              <div class="text-xs text-[#8fa89b] mt-1">= 10 сеансам ручного массажа</div>
+            </div>
+            <div class="bg-[#131c17]/80 p-4 rounded-2xl border border-[#23332a]">
+              <div class="font-serif text-2xl sm:text-3xl font-bold text-white">3 часа</div>
+              <div class="text-xs text-[#8fa89b] mt-1">в спортзале или 15 км бега</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Card / Promo -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <div class="absolute -inset-2 bg-gradient-to-r from-[#4f6e5d] to-[#25392e] rounded-3xl blur-lg opacity-30"></div>
+
+            <div class="relative glass-card rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold text-[#4ade80] bg-[#4ade80]/10 border border-[#4ade80]/30 px-3 py-1 rounded-full uppercase tracking-wider">
+                  Акция месяца
+                </span>
+                <span class="text-xs text-[#a3b8ad]">г. Поворино</span>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-gradient-to-br from-[#2e4738] to-[#1a2b22] border border-[#4f6e5d]/40 text-center space-y-2">
+                <div class="text-xs font-semibold text-[#8fa89b] uppercase">Специальное предложение</div>
+                <div class="font-serif text-3xl font-bold text-white">Скидка 25%</div>
+                <div class="text-xs text-[#c4d4cc]">на первую процедуру для новых клиентов!</div>
+              </div>
+
+              <div class="space-y-3 text-sm">
+                <div class="flex justify-between items-center p-3 rounded-xl bg-[#0f1412] border border-[#23332a]">
+                  <span class="text-[#c4d4cc]">БЭМ тела (базовый)</span>
+                  <span class="font-bold text-white">2 000 ₽</span>
+                </div>
+                <div class="flex justify-between items-center p-3 rounded-xl bg-[#0f1412] border border-[#23332a]">
+                  <span class="text-[#c4d4cc]">БЭМ тела (продвинутый)</span>
+                  <span class="font-bold text-white">3 000 ₽</span>
+                </div>
+                <div class="flex justify-between items-center p-3 rounded-xl bg-[#0f1412] border border-[#23332a]">
+                  <span class="text-[#c4d4cc]">Термоинфракрасный массаж</span>
+                  <span class="font-bold text-white">1 500 ₽</span>
+                </div>
+                <div class="flex justify-between items-center p-3 rounded-xl bg-[#0f1412] border border-[#23332a]">
+                  <span class="text-[#c4d4cc]">Ревитализирующий массаж</span>
+                  <span class="font-bold text-white">1 500 ₽</span>
+                </div>
+              </div>
+
+              <div class="pt-2 text-center">
+                <p class="text-xs text-[#8fa89b] mb-3">Запишитесь по телефону заранее:</p>
+                <a href="tel:+79803407915" class="w-full bg-[#355241] hover:bg-[#436551] text-white py-3.5 rounded-xl font-semibold text-sm transition-colors text-center cursor-pointer flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-phone"></i> Позвонить: +7 (980) 340-79-15
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT METHOD -->
+  <section id="about" class="py-24 bg-[#131c17] border-t border-b border-[#23332a]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+        <span class="text-xs font-semibold text-[#8fa89b] tracking-widest uppercase">Инновационная методика</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Что такое биоэнергетический массаж (БЭМ)?</h2>
+        <p class="text-[#a3b8ad] text-base sm:text-lg leading-relaxed">
+          Биоэнергетический массаж (часто сокращают до БЭМ) — это методика, которая сочетает классические массажные техники с воздействием на организм через слабые электрические импульсы.
+        </p>
+      </div>
+
+      <div class="glass-card rounded-3xl p-8 sm:p-10 mb-12 space-y-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">Принцип действия аппарата</h3>
+            <p class="text-[#c4d4cc] text-sm sm:text-base leading-relaxed">
+              Во время сеанса биотоки воздействуют на определённые зоны тела с помощью специального аппарата. Устройство генерирует импульсные токи низкой частоты (обычно около 8 вольт), параметры которых близки к естественным биотокам клеток организма. Через токопроводящие перчатки или электродные насадки эти импульсы передаются тканям.
+            </p>
+          </div>
+          <div class="lg:col-span-5 bg-[#0f1412] p-6 rounded-2xl border border-[#23332a] space-y-3">
+            <div class="text-xs font-semibold text-[#7fa893] uppercase tracking-wider">Синтез методик</div>
+            <p class="text-xs sm:text-sm text-[#a3b8ad] leading-relaxed">
+              <strong class="text-white font-medium">Биоэнергетический массаж объединяет в себе разнообразные техники массажа и виды физиотерапии, такие как:</strong>
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="bg-[#1a2920] text-[#c4d4cc] text-xs px-3 py-1.5 rounded-lg border border-[#2e4738]">Ручной массаж</span>
+              <span class="bg-[#1a2920] text-[#c4d4cc] text-xs px-3 py-1.5 rounded-lg border border-[#2e4738]">Баночный массаж</span>
+              <span class="bg-[#1a2920] text-[#c4d4cc] text-xs px-3 py-1.5 rounded-lg border border-[#2e4738]">Вакуумная терапия</span>
+              <span class="bg-[#1a2920] text-[#c4d4cc] text-xs px-3 py-1.5 rounded-lg border border-[#2e4738]">Иглоукалывание</span>
+              <span class="bg-[#1a2920] text-[#c4d4cc] text-xs px-3 py-1.5 rounded-lg border border-[#2e4738]">Массаж Гуаша</span>
+              <span class="bg-[#1a2920] text-[#c4d4cc] text-xs px-3 py-1.5 rounded-lg border border-[#2e4738]">Мануальная терапия</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mb-8">
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">На что воздействуют импульсы БЭМ?</h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-[#0f1412] rounded-2xl p-6 border border-[#23332a] space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-[#23332a] flex items-center justify-center text-[#7fa893] text-xl">
+            <i class="fa-solid fa-child"></i>
+          </div>
+          <h4 class="font-serif text-xl font-bold text-white">Мышечные волокна</h4>
+          <p class="text-xs text-[#a3b8ad] leading-relaxed">
+            Вызывает их чередующееся сокращение и расслабление, помогает быстро и глубоко снять мышечные спазмы.
+          </p>
+        </div>
+
+        <div class="bg-[#0f1412] rounded-2xl p-6 border border-[#23332a] space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-[#23332a] flex items-center justify-center text-[#7fa893] text-xl">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <h4 class="font-serif text-xl font-bold text-white">Сосуды</h4>
+          <p class="text-xs text-[#a3b8ad] leading-relaxed">
+            Способствует расширению сосудов и выраженной активизации микроциркуляции и кровотока.
+          </p>
+        </div>
+
+        <div class="bg-[#0f1412] rounded-2xl p-6 border border-[#23332a] space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-[#23332a] flex items-center justify-center text-[#7fa893] text-xl">
+            <i class="fa-solid fa-droplet"></i>
+          </div>
+          <h4 class="font-serif text-xl font-bold text-white">Лимфатическая система</h4>
+          <p class="text-xs text-[#a3b8ad] leading-relaxed">
+            Улучшает лимфоотток, активирует выведение токсинов, шлаков и избыточной жидкости.
+          </p>
+        </div>
+
+        <div class="bg-[#0f1412] rounded-2xl p-6 border border-[#23332a] space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-[#23332a] flex items-center justify-center text-[#7fa893] text-xl">
+            <i class="fa-solid fa-dna"></i>
+          </div>
+          <h4 class="font-serif text-xl font-bold text-white">Клеточный обмен</h4>
+          <p class="text-xs text-[#a3b8ad] leading-relaxed">
+            Ускоряет метаболизм и регенеративные процессы на клеточном уровне во всех тканях.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RESULTS SECTION -->
+  <section id="results" class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+        <span class="text-xs font-semibold text-[#8fa89b] tracking-widest uppercase">Доказанный эффект</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Какие результаты дает курс БЭМ?</h2>
+        <p class="text-[#a3b8ad] text-base">
+          Воздействие 1 сеанса БЭМ равноценно 10 сеансам классического ручного массажа, 3 часам тренировки в спортзале или 15 км бега.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#355241]/40 flex items-center justify-center text-[#4ade80] shrink-0 mt-1">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Избавление от отеков и лишнего веса</h4>
+            <p class="text-xs text-[#a3b8ad] leading-relaxed">За счет выведения лишней жидкости, активизации лимфы и разгона метаболизма.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#355241]/40 flex items-center justify-center text-[#4ade80] shrink-0 mt-1">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Снятие боли в спине и суставах</h4>
+            <p class="text-xs text-[#a3b8ad] leading-relaxed">Глубокое пробивание зажимов и устранение воспалительных процессов.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#355241]/40 flex items-center justify-center text-[#4ade80] shrink-0 mt-1">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Омоложение лица</h4>
+            <p class="text-xs text-[#a3b8ad] leading-relaxed">Повышение тургора кожи, подтяжка овала и выравнивание тона лица.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#355241]/40 flex items-center justify-center text-[#4ade80] shrink-0 mt-1">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Улучшение сна</h4>
+            <p class="text-xs text-[#a3b8ad] leading-relaxed">Нормализация работы вегетативной нервной системы и снятие тревожности.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#355241]/40 flex items-center justify-center text-[#4ade80] shrink-0 mt-1">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Снятие напряжения во всем теле</h4>
+            <p class="text-xs text-[#a3b8ad] leading-relaxed">Полное физическое и эмоциональное расслабление после первой же процедуры.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#355241]/40 flex items-center justify-center text-[#4ade80] shrink-0 mt-1">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Восстановление после травм и инсульта</h4>
+            <p class="text-xs text-[#a3b8ad] leading-relaxed">Ускоренная реабилитация мышц, суставов, связок и нервных окончаний.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#355241]/40 flex items-center justify-center text-[#4ade80] shrink-0 mt-1">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Органы малого таза</h4>
+            <p class="text-xs text-[#a3b8ad] leading-relaxed">Устранение застойных явлений в малом тазу и улучшение работы внутренних органов.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#355241]/40 flex items-center justify-center text-[#4ade80] shrink-0 mt-1">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Коррекция осанки</h4>
+            <p class="text-xs text-[#a3b8ad] leading-relaxed">Снятие асимметричного гипертонуса мышц спины и позвоночного столба.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 flex items-start gap-4 bg-[#1a2b22]/90 border-[#4f6e5d]">
+          <div class="w-10 h-10 rounded-xl bg-[#4f6e5d] flex items-center justify-center text-white shrink-0 mt-1">
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-xl font-bold text-white mb-1">Комплексное оздоровление</h4>
+            <p class="text-xs text-[#c4d4cc] leading-relaxed">Общее укрепление иммунитета, прилив сил, энергии и омоложение всего организма.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES & PRICING -->
+  <section id="services" class="py-24 bg-[#131c17] border-t border-b border-[#23332a]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div class="space-y-4">
+          <span class="text-xs font-semibold text-[#8fa89b] tracking-widest uppercase">Прайс-лист</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Услуги и стоимость</h2>
+        </div>
+        <div class="mt-4 md:mt-0 text-left md:text-right space-y-2">
+          <span class="inline-block bg-[#4ade80]/15 border border-[#4ade80]/40 text-[#4ade80] text-sm font-bold px-4 py-1.5 rounded-full">
+            🎁 Скидка на первую процедуру 25%
+          </span>
+          <p class="text-xs text-[#8fa89b]">Запись производится только по телефону: <a href="tel:+79803407915" class="text-white font-bold hover:underline">+7 (980) 340-79-15</a></p>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-3xl bg-gradient-to-r from-[#1c2e24] via-[#243b2e] to-[#1c2e24] border border-[#355241] mb-12 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div class="space-y-2 text-center md:text-left">
+          <div class="flex items-center gap-2 text-xs font-bold text-[#4ade80] uppercase tracking-wider justify-center md:justify-start">
+            <i class="fa-solid fa-tags"></i> Гибкая система скидок
+          </div>
+          <h3 class="font-serif text-2xl font-bold text-white">Абонементы и комплексные программы</h3>
+          <p class="text-sm text-[#a3b8ad]">
+            При записи на комплекс из нескольких процедур и приобретении абонемента на курс из 5–10 процедур существует гибкая система скидок!
+          </p>
+        </div>
+        <a href="tel:+79803407915" class="shrink-0 bg-[#355241] hover:bg-[#436551] text-white px-6 py-3.5 rounded-full font-semibold text-sm transition-all hover:-translate-y-0.5 flex items-center gap-2">
+          <i class="fa-solid fa-percent"></i> Узнать стоимость курса
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Service 1 -->
+        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between group hover:border-[#4f6e5d]/60 transition-all">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-[#8fa89b] bg-[#16211b] px-3 py-1 rounded-full border border-[#23332a]">Базовый уход</span>
+              <span class="font-serif text-3xl font-bold text-white">2 000 ₽</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white group-hover:text-[#7fa893] transition-colors">
+              Биоэнергетический массаж тела (базовый)
+            </h3>
+            <p class="text-[#a3b8ad] text-sm leading-relaxed">
+              Классический сеанс БЭМ с проработкой основных энергетических меридианов перчатками с биотоками. Быстро снимает усталость, очищает каналы и восстанавливает тонус.
+            </p>
+            <div class="text-xs text-[#7fa893] pt-2 border-t border-[#23332a]">
+              <i class="fa-solid fa-bolt mr-1"></i> 1 сеанс = 10 сеансам ручного массажа
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-[#23332a] flex items-center justify-between">
+            <span class="text-xs text-[#8fa89b]">Первый сеанс: <strong class="text-[#4ade80]">1 500 ₽</strong></span>
+            <a href="tel:+79803407915" class="bg-[#28382f] hover:bg-[#355241] text-white px-5 py-2 rounded-full text-xs font-semibold transition-colors">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between group hover:border-[#4f6e5d]/60 transition-all border-[#355241]">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-[#4ade80] bg-[#4ade80]/10 px-3 py-1 rounded-full border border-[#4ade80]/30">Максимум пользы</span>
+              <span class="font-serif text-3xl font-bold text-white">3 000 ₽</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white group-hover:text-[#7fa893] transition-colors">
+              Биоэнергетический массаж всего тела (продвинутый)
+            </h3>
+            <p class="text-[#a3b8ad] text-sm leading-relaxed">
+              Глубокий комплексный сеанс с дополнительной подробной проработкой шейно-воротниковой зоны, головы, лица и живота.
+            </p>
+            <div class="text-xs text-[#7fa893] pt-2 border-t border-[#23332a]">
+              <i class="fa-solid fa-sparkles mr-1"></i> Проработка головы, лица и живота
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-[#23332a] flex items-center justify-between">
+            <span class="text-xs text-[#8fa89b]">Первый сеанс: <strong class="text-[#4ade80]">2 250 ₽</strong></span>
+            <a href="tel:+79803407915" class="bg-[#355241] hover:bg-[#436551] text-white px-5 py-2 rounded-full text-xs font-semibold transition-colors">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between group hover:border-[#4f6e5d]/60 transition-all">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-[#8fa89b] bg-[#16211b] px-3 py-1 rounded-full border border-[#23332a]">Красота и омоложение</span>
+              <span class="font-serif text-3xl font-bold text-white">2 000 ₽</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white group-hover:text-[#7fa893] transition-colors">
+              Массаж лица
+            </h3>
+            <p class="text-[#a3b8ad] text-sm leading-relaxed">
+              Омолаживающий процедурный сеанс для лица: эффективная подтяжка, выравнивание тона и микрорельефа кожи, стимулирование собственного коллагена.
+            </p>
+            <div class="text-xs text-[#7fa893] pt-2 border-t border-[#23332a]">
+              <i class="fa-solid fa-face-smile mr-1"></i> Лифтинг-эффект и сияние
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-[#23332a] flex items-center justify-between">
+            <span class="text-xs text-[#8fa89b]">Первый сеанс: <strong class="text-[#4ade80]">1 500 ₽</strong></span>
+            <a href="tel:+79803407915" class="bg-[#28382f] hover:bg-[#355241] text-white px-5 py-2 rounded-full text-xs font-semibold transition-colors">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between group hover:border-[#4f6e5d]/60 transition-all">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-[#8fa89b] bg-[#16211b] px-3 py-1 rounded-full border border-[#23332a]">Глубокое прогревание</span>
+              <span class="font-serif text-3xl font-bold text-white">1 500 ₽</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white group-hover:text-[#7fa893] transition-colors">
+              Термоинфракрасный массаж
+            </h3>
+            <p class="text-[#a3b8ad] text-sm leading-relaxed">
+              Глубокое прогревание термоинфракрасным излучением в сочетании с магнитотерапией и светотерапией. Максимальное расслабление, очищение пор, детоксикация организма и выпрямление позвоночника.
+            </p>
+            <div class="text-xs text-[#7fa893] pt-2 border-t border-[#23332a]">
+              <i class="fa-solid fa-fire-flame-curved mr-1"></i> Магнитотерапия + светотерапия
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-[#23332a] flex items-center justify-between">
+            <span class="text-xs text-[#8fa89b]">Первый сеанс: <strong class="text-[#4ade80]">1 125 ₽</strong></span>
+            <a href="tel:+79803407915" class="bg-[#28382f] hover:bg-[#355241] text-white px-5 py-2 rounded-full text-xs font-semibold transition-colors">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between group hover:border-[#4f6e5d]/60 transition-all">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-[#8fa89b] bg-[#16211b] px-3 py-1 rounded-full border border-[#23332a]">Точки стоп & EMS</span>
+              <span class="font-serif text-3xl font-bold text-white">1 500 ₽</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white group-hover:text-[#7fa893] transition-colors">
+              Ревитализирующий массаж
+            </h3>
+            <p class="text-[#a3b8ad] text-sm leading-relaxed">
+              Воздействие через акупунктурные точки стоп анионами, EMS и терагерцовыми лучами оказывает антибактериальный, расслабляющий, согревающий и успокаивающий эффект. Улучшает кровообращение, укрепляет иммунитет.
+            </p>
+            <div class="text-xs text-[#7fa893] pt-2 border-t border-[#23332a]">
+              <i class="fa-solid fa-shoe-prints mr-1"></i> Терагерцовые лучи + анионы
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-[#23332a] flex items-center justify-between">
+            <span class="text-xs text-[#8fa89b]">Первый сеанс: <strong class="text-[#4ade80]">1 125 ₽</strong></span>
+            <a href="tel:+79803407915" class="bg-[#28382f] hover:bg-[#355241] text-white px-5 py-2 rounded-full text-xs font-semibold transition-colors">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="glass-card rounded-3xl p-8 flex flex-col justify-between group hover:border-[#4f6e5d]/60 transition-all">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-[#8fa89b] bg-[#16211b] px-3 py-1 rounded-full border border-[#23332a]">Локальная зона</span>
+              <span class="font-serif text-3xl font-bold text-white">1 500 ₽</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white group-hover:text-[#7fa893] transition-colors">
+              Проработка отдельных зон
+            </h3>
+            <p class="text-[#a3b8ad] text-sm leading-relaxed">
+              Прицельное глубокое воздействие на определенные проблемные участки тела (спина, шейно-воротниковая зона, плечевой пояс, ноги или суставы).
+            </p>
+            <div class="text-xs text-[#7fa893] pt-2 border-t border-[#23332a]">
+              <i class="fa-solid fa-bullseye mr-1"></i> Точечное решение боли
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-[#23332a] flex items-center justify-between">
+            <span class="text-xs text-[#8fa89b]">Первый сеанс: <strong class="text-[#4ade80]">1 125 ₽</strong></span>
+            <a href="tel:+79803407915" class="bg-[#28382f] hover:bg-[#355241] text-white px-5 py-2 rounded-full text-xs font-semibold transition-colors">
+              Позвонить
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section id="reviews" class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+        <div class="space-y-4">
+          <span class="text-xs font-semibold text-[#8fa89b] tracking-widest uppercase">Отзывы гостей</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Что говорят в Поворино о «Центре ЗдоровьЯ»</h2>
+        </div>
+        <div class="mt-4 md:mt-0">
+          <button onclick="openReviewModal()" class="bg-[#355241] hover:bg-[#436551] text-white px-6 py-3 rounded-full font-semibold text-sm transition-all shadow-md shadow-[#355241]/30 flex items-center gap-2 cursor-pointer">
+            <i class="fa-solid fa-pen-to-square"></i> Оставить отзыв
+          </button>
+        </div>
+      </div>
+
+      <!-- Reviews Grid container -->
+      <div id="reviews-container" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Заполняется динамически из JS -->
+      </div>
+
+      <!-- Expand / Collapse Button -->
+      <div id="expand-reviews-wrapper" class="text-center mt-12 hidden">
+        <button id="expand-reviews-btn" onclick="toggleReviewsExpansion()" class="px-8 py-3 rounded-full font-semibold text-sm border border-[#355241] hover:bg-[#1f3027] text-white transition-all inline-flex items-center gap-2 cursor-pointer">
+          <span id="expand-btn-text">Развернуть все отзывы</span>
+          <i id="expand-btn-icon" class="fa-solid fa-chevron-down text-xs"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY SECTION -->
+  <section class="py-24 bg-[#0f1412]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">Атмосфера нашего центра</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="overflow-hidden rounded-3xl h-64 cursor-pointer" onclick="openLightbox('public/3c6406a4-f541-4304-803f-abbfa37853cf.jpg')">
+          <img src="public/3c6406a4-f541-4304-803f-abbfa37853cf.jpg" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Атмосфера">
+        </div>
+        <div class="overflow-hidden rounded-3xl h-64 cursor-pointer" onclick="openLightbox('public/75c57b31-4219-4b92-82e2-68d7476f9655.jpg')">
+          <img src="public/75c57b31-4219-4b92-82e2-68d7476f9655.jpg" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Массаж">
+        </div>
+        <div class="overflow-hidden rounded-3xl h-64 cursor-pointer" onclick="openLightbox('public/2590d2fd-1195-4173-8617-8d92334efcd8.jpg')">
+          <img src="public/2590d2fd-1195-4173-8617-8d92334efcd8.jpg" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Уют">
+        </div>
+        <div class="overflow-hidden rounded-3xl h-64 cursor-pointer" onclick="openLightbox('public/9363ade8-e609-4fe8-ac55-8548edf6c4ec.jpg')">
+          <img src="public/9363ade8-e609-4fe8-ac55-8548edf6c4ec.jpg" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Оборудование">
+        </div>
+        <div class="overflow-hidden rounded-3xl h-64 cursor-pointer" onclick="openLightbox('public/5602555a-b6b3-42b1-ac4f-fcaad5b64a03.jpg')">
+          <img src="public/5602555a-b6b3-42b1-ac4f-fcaad5b64a03.jpg" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Интерьер">
+        </div>
+        <div class="overflow-hidden rounded-3xl h-64 cursor-pointer" onclick="openLightbox('public/dd67652c-c167-4a00-9568-e06f7355987e.jpg')">
+          <img src="public/dd67652c-c167-4a00-9568-e06f7355987e.jpg" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Детали">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 z-[100] bg-black/90 hidden items-center justify-center p-4 cursor-zoom-out" onclick="closeLightbox()">
+    <button class="absolute top-6 right-6 text-white text-4xl hover:text-gray-300">&times;</button>
+    <img id="lightbox-img" src="" class="max-h-[90vh] max-w-[90vw] object-contain rounded-lg" onclick="event.stopPropagation()">
+  </div>
+
+  <!-- CONTACTS SECTION -->
+  <section id="contacts" class="py-24 bg-[#131c17] border-t border-[#23332a]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+        <!-- Contact Info -->
+        <div class="lg:col-span-5 space-y-8">
+          <div>
+            <span class="text-xs font-semibold text-[#8fa89b] tracking-widest uppercase">Ждем вас в гости</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Контакты и адрес</h2>
+          </div>
+
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-[#23332a] flex items-center justify-center text-[#7fa893] shrink-0 mt-1">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-white">Адрес центра</h4>
+                <p class="text-[#a3b8ad] text-sm mt-1">г. Поворино, ул. Советская, д. 31</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-[#23332a] flex items-center justify-center text-[#7fa893] shrink-0 mt-1">
+                <i class="fa-solid fa-phone text-[#4ade80]"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-white">Телефон для записи</h4>
+                <p class="text-[#a3b8ad] text-base mt-1 font-bold">
+                  <a href="tel:+79803407915" class="text-white hover:text-[#7fa893] transition-colors">+7 (980) 340-79-15</a>
+                </p>
+                <p class="text-xs text-[#4ade80] mt-0.5">⚠️ Запись осуществляется ТОЛЬКО по телефону</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-[#23332a] flex items-center justify-center text-[#7fa893] shrink-0 mt-1">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-white">Режим работы</h4>
+                <p class="text-[#a3b8ad] text-sm mt-1">По предварительной записи по телефону</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone Booking Box -->
+          <div class="glass-card rounded-2xl p-6 space-y-4 border-[#355241]">
+            <h4 class="font-semibold text-white flex items-center gap-2 text-base">
+              <i class="fa-solid fa-phone-volume text-[#7fa893]"></i> Как записаться на сеанс?
+            </h4>
+            <p class="text-[#a3b8ad] text-xs sm:text-sm leading-relaxed">
+              Позвоните по номеру <strong class="text-white">+7 (980) 340-79-15</strong>. Мы проконсультируем вас по всем процедурам, подберем удобный день и ответим на любые вопросы!
+            </p>
+            <a href="tel:+79803407915" class="w-full bg-[#355241] hover:bg-[#436551] text-white py-3 rounded-xl font-semibold text-sm transition-colors text-center block">
+              Позвонить прямо сейчас
+            </a>
+          </div>
+        </div>
+
+        <!-- Map Simulation / Embed -->
+        <div class="lg:col-span-7">
+          <div class="relative h-[450px] w-full rounded-3xl overflow-hidden border border-[#23332a] glass-card">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?z=16&ol=biz&text=Поворино%20Советская%2031&ll=42.251,51.196"
+              width="100%"
+              height="100%"
+              frameborder="0"
+              style="border:0; filter: invert(90%) hue-rotate(180deg) saturate(70%);"
+              allowfullscreen="true">
+            </iframe>
+
+            <div class="absolute bottom-6 left-6 bg-[#0f1412]/90 backdrop-blur-md p-4 rounded-2xl border border-[#23332a] shadow-xl">
+              <div class="text-xs font-semibold text-white">«Центр ЗдоровьЯ»</div>
+              <div class="text-[11px] text-[#8fa89b] mt-0.5">г. Поворино, ул. Советская, д. 31</div>
+              <div class="text-[11px] text-[#4ade80] font-bold mt-1">+7 (980) 340-79-15</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0b0f0d] border-t border-[#23332a] py-12 text-center text-xs text-[#8fa89b]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <div class="flex items-center justify-center gap-2 font-serif text-xl font-bold text-white">
+        <i class="fa-solid fa-spa text-[#527d65]"></i> Центр ЗдоровьЯ
+      </div>
+      <p>Салон биоэнергетического массажа в г. Поворино, ул. Советская, д. 31</p>
+      <p class="font-semibold text-white">Запись только по телефону: <a href="tel:+79803407915" class="text-[#7fa893] underline">+7 (980) 340-79-15</a></p>
+      <p class="text-[10px] text-[#556b5e] pt-2">Не является медицинской услугой. Имеются противопоказания, необходима консультация специалиста.</p>
+    </div>
+  </footer>
+
+  <!-- REVIEW MODAL -->
+  <div id="review-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="glass-card max-w-md w-full rounded-3xl p-8 relative space-y-6">
+      <button onclick="closeReviewModal()" class="absolute top-6 right-6 text-[#8fa89b] hover:text-white text-xl cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="space-y-2">
+        <h3 class="font-serif text-2xl font-bold text-white">Оставить отзыв</h3>
+        <p class="text-[#a3b8ad] text-xs">Поделитесь своими впечатлениями о визите в «Центр ЗдоровьЯ».</p>
+      </div>
+
+      <form id="review-form" onsubmit="submitReview(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-[#8fa89b] uppercase mb-1">Ваше имя</label>
+          <input type="text" id="review-name" required placeholder="Елена" class="w-full bg-[#0f1412] border border-[#23332a] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#4f6e5d]">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-[#8fa89b] uppercase mb-1">Город / населенный пункт</label>
+          <input type="text" id="review-city" value="г. Поворино" placeholder="г. Поворино" class="w-full bg-[#0f1412] border border-[#23332a] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#4f6e5d]">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-[#8fa89b] uppercase mb-1">Оценка</label>
+          <select id="review-rating" class="w-full bg-[#0f1412] border border-[#23332a] rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#4f6e5d]">
+            <option value="5">⭐⭐⭐⭐⭐ (5/5 — Великолепно)</option>
+            <option value="4">⭐⭐⭐⭐ (4/5 — Хорошо)</option>
+            <option value="3">⭐⭐⭐ (3/5 — Нормально)</option>
+            <option value="2">⭐⭐ (2/5 — Плохо)</option>
+            <option value="1">⭐ (1/5 — Ужасно)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-[#8fa89b] uppercase mb-1">Ваш отзыв</label>
+          <textarea id="review-text" required rows="4" placeholder="Расскажите о процедуре и ваших ощущениях..." class="w-full bg-[#0f1412] border border-[#23332a] rounded-xl p-4 text-sm text-white focus:outline-none focus:border-[#4f6e5d] resize-none"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-[#355241] hover:bg-[#436551] text-white py-3.5 rounded-xl font-semibold text-sm transition-colors shadow-lg shadow-[#355241]/30 cursor-pointer mt-2">
+          Отправить отзыв
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Lightbox logic
+    function openLightbox(src) {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      lightboxImg.src = src;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+    }
+
+    function closeLightbox() {
+      const lightbox = document.getElementById('lightbox');
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    }
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Reviews logic
+    let allReviews = [];
+    let isExpanded = false;
+    const INITIAL_DISPLAY_COUNT = 3;
+
+    async function fetchReviews() {
+      try {
+        const response = await fetch('/api/reviews');
+        const data = await response.json();
+        if (data.success) {
+          allReviews = data.reviews;
+          renderReviews();
+        }
+      } catch (e) {
+        console.error('Ошибка загрузки отзывов:', e);
+      }
+    }
+
+    function renderReviews() {
+      const container = document.getElementById('reviews-container');
+      const expandWrapper = document.getElementById('expand-reviews-wrapper');
+
+      if (!container) return;
+
+      if (allReviews.length === 0) {
+        container.innerHTML = '<p class="text-center text-[#8fa89b] col-span-3 py-8">Пока нет отзывов. Станьте первыми!</p>';
+        expandWrapper.classList.add('hidden');
+        return;
+      }
+
+      // Если отзывов больше чем INITIAL_DISPLAY_COUNT, показываем кнопку развернуть
+      if (allReviews.length > INITIAL_DISPLAY_COUNT) {
+        expandWrapper.classList.remove('hidden');
+      } else {
+        expandWrapper.classList.add('hidden');
+      }
+
+      const reviewsToShow = isExpanded ? allReviews : allReviews.slice(0, INITIAL_DISPLAY_COUNT);
+
+      container.innerHTML = reviewsToShow.map(r => {
+        const stars = '<i class="fa-solid fa-star"></i>'.repeat(r.rating);
+        return `
+          <div class="glass-card rounded-3xl p-8 space-y-6 flex flex-col justify-between animate-in fade-in duration-300">
+            <div class="space-y-4">
+              <div class="flex items-center gap-1 text-amber-400 text-sm">
+                ${stars}
+              </div>
+              <p class="text-[#c4d4cc] text-sm italic leading-relaxed">
+                ${escapeHtml(r.text)}
+              </p>
+            </div>
+            <div class="pt-4 border-t border-[#23332a] flex items-center justify-between">
+              <div>
+                <div class="font-semibold text-white text-sm">${escapeHtml(r.name)}</div>
+                <div class="text-xs text-[#8fa89b]">${escapeHtml(r.city || 'г. Поворино')}</div>
+              </div>
+              <span class="text-xs text-[#8fa89b]">${escapeHtml(r.date)}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Обновляем текст кнопки
+      const btnText = document.getElementById('expand-btn-text');
+      const btnIcon = document.getElementById('expand-btn-icon');
+      if (isExpanded) {
+        btnText.textContent = 'Свернуть отзывы';
+        btnIcon.className = 'fa-solid fa-chevron-up text-xs';
+      } else {
+        btnText.textContent = `Развернуть все отзывы (${allReviews.length})`;
+        btnIcon.className = 'fa-solid fa-chevron-down text-xs';
+      }
+    }
+
+    function toggleReviewsExpansion() {
+      isExpanded = !isExpanded;
+      renderReviews();
+    }
+
+    // Modal controls for reviews
+    const reviewModal = document.getElementById('review-modal');
+
+    function openReviewModal() {
+      reviewModal.classList.remove('hidden');
+      reviewModal.classList.add('flex');
+    }
+
+    function closeReviewModal() {
+      reviewModal.classList.add('hidden');
+      reviewModal.classList.remove('flex');
+    }
+
+    async function submitReview(e) {
+      e.preventDefault();
+      const name = document.getElementById('review-name').value;
+      const city = document.getElementById('review-city').value;
+      const rating = document.getElementById('review-rating').value;
+      const text = document.getElementById('review-text').value;
+
+      try {
+        const response = await fetch('/api/reviews', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, city, rating, text })
+        });
+        const result = await response.json();
+
+        if (result.success) {
+          alert(result.message);
+          closeReviewModal();
+          document.getElementById('review-form').reset();
+          isExpanded = true; // Разворачиваем, чтобы клиент сразу увидел свой отзыв
+          await fetchReviews();
+        } else {
+          alert(result.error || 'Произошла ошибка');
+        }
+      } catch (err) {
+        console.error('Ошибка отправки отзыва:', err);
+        alert('Не удалось отправить отзыв. Проверьте соединение с сервером.');
+      }
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+    }
+
+    // Загружаем отзывы при старте
+    window.addEventListener('DOMContentLoaded', () => {
+      fetchReviews();
+    });
+
+    window.addEventListener('click', (e) => {
+      if (e.target === reviewModal) closeReviewModal();
+    });
+  </script>
+</body>
+</html>
